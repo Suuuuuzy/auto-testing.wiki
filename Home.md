@@ -22,4 +22,17 @@ output:
 `miniapp_data/utils/tmp.log`
 
 remove empty logs and decode the log
+
 `python miniapp_data/utils/check_logs/rm_empty_log.py`
+
+analyze the log after decoding:
+
+`python miniapp_data/utils/check_logs/decoded_check.py`
+
+check how many errors while running test
+
+`python miniapp_data/utils/check_logs/check_error.py`
+
+output:
+
+`error_appids.txt`
