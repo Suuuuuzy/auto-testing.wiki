@@ -18,6 +18,7 @@ check how many of them include query in their project.config.json/project.privat
 `miniapp_data/utils/check_query.py`
 
 output:
+
 `miniapp_data/utils/tmp.log`
 
 remove empty logs and decode the log
