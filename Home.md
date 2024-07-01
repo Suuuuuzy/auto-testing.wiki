@@ -35,4 +35,6 @@ check how many errors while running test
 
 output:
 
-`error_appids.txt`
+`miniapp_data/utils/check_logs/error_appids.txt`
+
+it's a json file
