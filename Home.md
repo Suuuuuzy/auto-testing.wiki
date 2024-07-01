@@ -13,7 +13,7 @@ output:
 
 `miniapp_data/utils/check_wxpay_list.log`
 
-## check how many of them include query in their project.config.json/project.private.config.json/
+## check how many of them include query in their project.config.json/project.private.config.json
 
 `miniapp_data/utils/check_query.py`
 
